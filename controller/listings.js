@@ -96,10 +96,13 @@ module.exports.deleteListing = async (req, res) => {
 module.exports.findListing = async (req, res) => {
   let { search } = req.query;
   let allListings = await Listing.find({
-    title: { $regex: search, $options: "i" },
+    title: { $regex: `^${search}$`, $options: "i" },
   });
   if (allListings.length > 0) {
-    return res.render("listings/index.ejs", { allListings });
+    return res.render("listings/index.ejs", {
+      allListings,
+      currentFilter: "all",
+    });
   }
   req.flash("error", "No listings exist according to your search");
   res.redirect("/listings");
@@ -109,12 +112,12 @@ module.exports.filterListings = async (req, res) => {
   let { category } = req.params;
 
   if (category === "trending") {
-    // let allListings = await Listing.find({}); // Your trending query can go here
-    // return res.render("listings/index.ejs", {
-    //   allListings,
-    //   currentFilter: category,
-    // });
-    return res.redirect("/listings");
+    let allListings = await Listing.find({}); // Your trending query can go here
+    return res.render("listings/index.ejs", {
+      allListings,
+      currentFilter: category,
+    });
+    // return res.redirect("/listings");
   }
   let allListings = await Listing.find({ category: category });
   if (allListings.length > 0) {
