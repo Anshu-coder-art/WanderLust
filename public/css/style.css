@@ -1,0 +1,235 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.container {
+  flex: 1;
+}
+.navbar {
+  height: 5rem;
+  background-color: white;
+}
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+}
+.nav-link {
+  color: #222222 !important;
+}
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+}
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+.f-info {
+  text-align: center;
+  height: 8rem;
+  background-color: #ebebeb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: space-evenly;
+}
+
+/* cards */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+.card-text p {
+  font-weight: 400;
+}
+.listing-link {
+  text-decoration: none;
+}
+.card-img-overlay {
+  opacity: 0;
+}
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+.add-btn,
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+  width: 108px;
+}
+
+/* show page */
+.show-img {
+  height: 30vh;
+}
+
+.btns {
+  display: flex;
+}
+.del-btn {
+  width: 108px;
+}
+.fa-star {
+  color: red;
+}
+.fa-trash {
+  color: red;
+}
+
+/* map styling */
+#map {
+  height: 300px;
+  width: 700px;
+  border-radius: 5px;
+}
+
+.listing-popup .mapboxgl-popup-content {
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.popup-content h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #222;
+}
+
+.popup-content p {
+  font-size: 12px;
+  color: #666;
+  margin: 0 0 7px;
+}
+
+.popup-content p i {
+  color: #fe424d;
+  margin-right: 4px;
+}
+
+.popup-content small {
+  font-size: 11px;
+  color: #888;
+}
+
+.listing-popup .mapboxgl-popup-close-button {
+  font-size: 16px;
+  color: #777;
+}
+
+.listing-popup .mapboxgl-popup-close-button:hover {
+  color: #fe424d;
+  background: transparent;
+}
+.search-input {
+  border-radius: 25px;
+  padding: 0.5rem 3rem;
+}
+.search-btn {
+  /* background-color: #fe424d; */
+  color: #fe424d;
+  border: 1px solid #fe424d;
+  cursor: pointer;
+  border-radius: 25px;
+  padding: 0 1rem;
+}
+.search-btn:hover {
+  background-color: #fe424d;
+  color: #fff;
+}
+.search-btn i {
+  display: inline;
+  margin-right: 0.5rem;
+}
+#main {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+}
+#filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+.filter {
+  text-align: center;
+  margin-top: 2rem;
+  opacity: 0.7;
+}
+.filter:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+.filter > p {
+  font-size: 0.8rem;
+}
+.tax-info {
+  display: none;
+}
+.form-check-input {
+  cursor: pointer;
+}
+.tax-toggle {
+  border: 1px solid black;
+  border-radius: 1rem;
+  height: 3.5rem;
+  padding: 1rem;
+  margin-left: 2rem;
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+#filters button {
+  /* text-decoration: none; */
+  all: unset;
+  cursor: pointer;
+}
+#filters button {
+  all: unset;
+  cursor: pointer;
+}
+#filters button.active {
+  color: black;
+}
+#filters button.active .filter {
+  opacity: 1;
+  color: black;
+  border-bottom: 2px solid black;
+  transform: translateY(-5px);
+}
+
+#filters .filter {
+  padding-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+#filters button.active .filter p,
+#filters button.active .filter i {
+  color: black;
+}
