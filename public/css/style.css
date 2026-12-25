@@ -233,3 +233,84 @@ body {
 #filters button.active .filter i {
   color: black;
 }
+
+/* ---------- Responsive: phones, tablets, laptops ---------- */
+.navbar {
+  height: auto;
+  min-height: 5rem;
+}
+#map {
+  width: 100%;
+}
+.show-img {
+  min-height: 220px;
+}
+.f-info {
+  height: auto;
+  min-height: 8rem;
+  padding: 1rem;
+  gap: 0.5rem;
+  align-content: center;
+}
+h3,
+.card-title,
+.card-text {
+  overflow-wrap: anywhere;
+}
+
+/* small laptops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .search-input {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* tablets and phones */
+@media (max-width: 991.98px) {
+  .navbar-collapse .navbar-nav {
+    padding: 0.25rem 0;
+  }
+  .search-input {
+    min-width: 0;
+    padding: 0.5rem 1rem;
+  }
+  .search-btn {
+    white-space: nowrap;
+  }
+  /* filters scroll sideways in one row */
+  #filters {
+    width: 100%;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 1.5rem;
+  }
+  #filters form {
+    flex: 0 0 auto;
+  }
+  .filter > p {
+    white-space: nowrap;
+    margin-bottom: 0;
+  }
+  .tax-toggle {
+    width: 100%;
+    margin: 1rem 0 0;
+    justify-content: center;
+  }
+}
+
+/* phones */
+@media (max-width: 575.98px) {
+  .card-img-top:not(.show-img) {
+    height: 16rem !important;
+  }
+}
+
+/* review cards: side space on phones */
+@media (max-width: 767.98px) {
+  .review-card {
+    width: calc(100% - 2.5rem);
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+  }
+}
